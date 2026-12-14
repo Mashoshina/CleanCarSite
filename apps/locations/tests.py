@@ -1,7 +1,7 @@
 from django.test import SimpleTestCase
 
-from .models import Location
-from .selectors import location_supports_booking_type
+from apps.locations.models import Location
+from apps.locations.selectors import location_supports_booking_type
 
 
 class LocationSupportsBookingTypeTests(SimpleTestCase):

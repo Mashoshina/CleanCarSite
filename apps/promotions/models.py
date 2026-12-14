@@ -26,7 +26,7 @@ class Promotion(models.Model):
 
     def save(self, *args, **kwargs):
         if not self.slug:
-            base_slug = slugify(self.name, allow_unicode=True)
+            base_slug = slugify(self.title, allow_unicode=True)
             slug = base_slug
             suffix = 2
 
