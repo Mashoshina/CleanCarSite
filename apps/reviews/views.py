@@ -11,6 +11,7 @@ class ReviewListView(APIView):
     """Публичный список отзывов. При limit можно получить только часть."""
 
     permission_classes = [AllowAny]
+    authentication_classes = []
 
     def get(self, request):
         limit_value = request.query_params.get("limit")

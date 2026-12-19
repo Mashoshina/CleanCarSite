@@ -26,6 +26,7 @@ class BookingListCreateView(APIView):
     """
 
     permission_classes = [AllowAny]
+    authentication_classes = []
 
     def get(self, request):
         location_id = request.query_params.get("location")
