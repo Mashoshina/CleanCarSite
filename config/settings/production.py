@@ -3,6 +3,10 @@ import os
 from django.core.exceptions import ImproperlyConfigured
 
 from .base import *
+MIDDLEWARE.insert(
+    1,
+    "whitenoise.middleware.WhiteNoiseMiddleware"
+)
 
 DEBUG = False
 
